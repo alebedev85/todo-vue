@@ -1,0 +1,14 @@
+.todoInput {
+  display: flex;
+  justify-content: space-between;
+}
+
+input {
+  padding: 0.5rem;
+  width: 76%;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  min-width: 70px;
+}
